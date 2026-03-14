@@ -1,0 +1,6 @@
+Hello world.
+
+This is a simple sample file.
+It has multiple lines.
+
+Learning Python and FastAPI is fun.
